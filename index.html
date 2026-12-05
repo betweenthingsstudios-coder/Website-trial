@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>November at Between Things</title>
-<meta name="description" content="November at Between Things, Juhu — pottery, coffee brewing, origami lamps, collage, sound healing, book reading &amp; tea tasting, needle felting, colour painting and movie nights.">
+<title>December at Between Things</title>
+<meta name="description" content="December at Between Things, Juhu — mixology, open mic, cyanotype, vision boards, poetry, sound healing, story writing, clay charms, book reading, a Christmas party, movie night, pottery, breathwork &amp; yoga, Christmas lunch, origami lamps and a Christmas mixer.">
 <meta name="theme-color" content="#ECE1C9">
 
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -18,15 +18,15 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.betweenthings.studio/">
 <meta property="og:site_name" content="Between Things">
-<meta property="og:title" content="November at Between Things">
-<meta property="og:description" content="November at Between Things, Juhu — pottery, coffee brewing, origami lamps, collage, sound healing, book reading &amp; tea tasting, needle felting, colour painting and movie nights.">
+<meta property="og:title" content="December at Between Things">
+<meta property="og:description" content="December at Between Things, Juhu — mixology, open mic, cyanotype, vision boards, poetry, sound healing, story writing, clay charms, book reading, a Christmas party, movie night, pottery, breathwork &amp; yoga, Christmas lunch, origami lamps and a Christmas mixer.">
 <meta property="og:image" content="https://www.betweenthings.studio/icons/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Between Things logo">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="November at Between Things">
-<meta name="twitter:description" content="November at Between Things, Juhu — pottery, coffee brewing, origami lamps, collage, sound healing, book reading &amp; tea tasting, needle felting, colour painting and movie nights.">
+<meta name="twitter:title" content="December at Between Things">
+<meta name="twitter:description" content="December at Between Things, Juhu — mixology, open mic, cyanotype, vision boards, poetry, sound healing, story writing, clay charms, book reading, a Christmas party, movie night, pottery, breathwork &amp; yoga, Christmas lunch, origami lamps and a Christmas mixer.">
 <meta name="twitter:image" content="https://www.betweenthings.studio/icons/og-image.png">
 <link rel="preload" href="assets/fonts/dosis.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -65,7 +65,7 @@
     --u: calc(100cqw / 1080);
     position: relative;
     width: 100%;
-    height: calc(3124 * var(--u));
+    height: calc(6028 * var(--u));
     overflow: hidden;
   }
 
@@ -129,7 +129,8 @@
   }
   .event:hover { filter: brightness(1.06); }
   .event:active { filter: brightness(0.94); }
-  .event.sold-out { cursor: default; }
+  .event.sold-out, .event.no-link { cursor: default; }
+  .event.no-link:hover, .event.no-link:active { filter: none; }
   .event.sold-out:hover, .event.sold-out:active { filter: none; }
   .event.sold-out .sold-text { opacity: 0.55; }
   .stamp {
@@ -155,16 +156,16 @@
   .social { position: absolute; display: block; z-index: 1; }
   .social img { position: static; width: 100%; }
   .social:focus-visible { outline: calc(3 * var(--u)) solid var(--border); outline-offset: calc(6 * var(--u)); border-radius: 4px; }
-  .ig   { left: calc(320 * var(--u)); top: calc(2669 * var(--u)); width: calc(84 * var(--u)); }
-  .mail { left: calc(489 * var(--u)); top: calc(2674 * var(--u)); width: calc(101 * var(--u)); }
-  .wa   { left: calc(677 * var(--u)); top: calc(2669 * var(--u)); width: calc(84 * var(--u)); }
-  .logo { left: calc(220 * var(--u)); top: calc(2812 * var(--u)); width: calc(611 * var(--u)); }
+  .ig   { left: calc(320 * var(--u)); top: calc(5573 * var(--u)); width: calc(84 * var(--u)); }
+  .mail { left: calc(489 * var(--u)); top: calc(5578 * var(--u)); width: calc(101 * var(--u)); }
+  .wa   { left: calc(677 * var(--u)); top: calc(5573 * var(--u)); width: calc(84 * var(--u)); }
+  .logo { left: calc(220 * var(--u)); top: calc(5716 * var(--u)); width: calc(611 * var(--u)); }
 
   .address {
     position: absolute;
     left: calc(120 * var(--u));
     width: calc(840 * var(--u));
-    top: calc(2962 * var(--u));
+    top: calc(5866 * var(--u));
     margin: 0;
     font-family: "Dosis", sans-serif;
     font-style: normal;
@@ -189,26 +190,41 @@
     <!-- Sparkles (decorative) -->
     <img class="sparkles" src="assets/sparkles.png" alt="" aria-hidden="true" style="--s:1;     left:calc(889 * var(--u));  top:calc(23 * var(--u))">
     <img class="sparkles" src="assets/sparkles.png" alt="" aria-hidden="true" style="left:calc(70.3 * var(--u)); top:calc(1206.3 * var(--u))">
-    <img class="sparkles" src="assets/sparkles.png" alt="" aria-hidden="true" style="left:calc(912.3 * var(--u)); top:calc(1679.5 * var(--u))">
-    <img class="sparkles" src="assets/sparkles.png" alt="" aria-hidden="true" style="left:calc(0.3 * var(--u)); top:calc(2529.5 * var(--u))">
-    <img class="sparkles" src="assets/sparkles.png" alt="" aria-hidden="true" style="--s:1; left:calc(903 * var(--u)); top:calc(2789 * var(--u))">
+    <img class="sparkles" src="assets/sparkles.png" alt="" aria-hidden="true" style="left:calc(912.3 * var(--u)); top:calc(1915.5 * var(--u))">
+    <img class="sparkles" src="assets/sparkles.png" alt="" aria-hidden="true" style="left:calc(70.3 * var(--u)); top:calc(2658.3 * var(--u))">
+    <img class="sparkles" src="assets/sparkles.png" alt="" aria-hidden="true" style="left:calc(912.3 * var(--u)); top:calc(3367.5 * var(--u))">
+    <img class="sparkles" src="assets/sparkles.png" alt="" aria-hidden="true" style="left:calc(70.3 * var(--u)); top:calc(4074.3 * var(--u))">
+    <img class="sparkles" src="assets/sparkles.png" alt="" aria-hidden="true" style="left:calc(912.3 * var(--u)); top:calc(4783.5 * var(--u))">
+    <img class="sparkles" src="assets/sparkles.png" alt="" aria-hidden="true" style="--s:1; left:calc(903 * var(--u)); top:calc(5693 * var(--u))">
 
     <!-- Header -->
     <img class="arch" src="assets/arch.png" alt="" aria-hidden="true">
-    <h1 aria-label="November at Between Things">
-      <span class="title title-1" aria-hidden="true">NOVEMBER</span>
+    <h1 aria-label="December at Between Things">
+      <span class="title title-1" aria-hidden="true">DECEMBER</span>
       <img class="at" src="assets/at.png" alt="at">
       <span class="title title-2" aria-hidden="true">BETWEEN THINGS</span>
     </h1>
 
     <!-- Events: --y = box top, --h = box height, --pt = text offset (design px) -->
-    <nav aria-label="November events">
-      <a class="event" style="--y:1274.5; --h:154; --pt:19" href="https://offlyn.life/e/kclkqyq" target="_blank" rel="noopener">NEEDLE FELTING<br>27 NOV, FRI · 5:30–7:30 PM</a>
-      <a class="event" style="--y:1510.5; --h:154; --pt:19" href="https://offlyn.life/e/P4rmPzx" target="_blank" rel="noopener">MOVIE NIGHT<br>27 NOV, FRI · 7–9:45 PM</a>
-      <a class="event" style="--y:1746.5; --h:154; --pt:19" href="https://offlyn.life/e/5a7UF8a" target="_blank" rel="noopener">HAND BUILDING: POTTERY<br>28 NOV, SAT · 4–6 PM</a>
-      <a class="event" style="--y:1982.5; --h:154; --pt:19" href="https://offlyn.life/e/U7LScGs" target="_blank" rel="noopener">MEND IT, DON’T END IT<br>28 NOV, SAT · 4–6 PM</a>
-      <a class="event" style="--y:2218.5; --h:154; --pt:19" href="https://offlyn.life/e/fOkzHPU" target="_blank" rel="noopener">SGRAFFITO POTTERY<br>29 NOV, SUN · 1–3 PM</a>
-      <a class="event" style="--y:2454.5; --h:154; --pt:19" href="https://offlyn.life/e/7ROOPR7" target="_blank" rel="noopener">EXPRESS WITH COLORS<br>29 NOV, SUN · 4–6 PM</a>
+    <nav aria-label="December events">
+      <a class="event" style="--y:1274.5; --h:154; --pt:19" href="https://urbanaut.app/spot/taste" target="_blank" rel="noopener">MIXOLOGY BY THE LISTENING CLUB<br>5 DEC, SAT · 4–7 PM</a>
+      <a class="event" style="--y:1510.5; --h:154; --pt:19" href="https://docs.google.com/forms/d/e/1FAIpQLScqZzmnlrApYsukzAli0ukaWtRa97EsBUfMSuOsN2i5CpGeXA/viewform" target="_blank" rel="noopener">WORDS’ WORTH: OPEN MIC<br>6 DEC, SUN · 7–9 PM</a>
+      <a class="event" style="--y:1746.5; --h:154; --pt:19" href="https://offlyn.life/e/S1W8fsn" target="_blank" rel="noopener">CYANOTYPE WORKSHOP<br>12 DEC, SAT · 11 AM–1 PM</a>
+      <a class="event" style="--y:1982.5; --h:154; --pt:19" href="https://www.instagram.com/p/DgX1MznGHL6/" target="_blank" rel="noopener">VISION BOARD MAKING (“DEAR 2027”)<br>12 DEC, SAT · 5–7 PM</a>
+      <div class="event no-link" style="--y:2218.5; --h:154; --pt:19">SOMETHING LIKE POETRY<br>12 DEC, SAT · 5–7 PM</div>
+      <div class="event no-link" style="--y:2454.5; --h:190; --pt:9">SOUND &amp; SOUL<br>SOUND THERAPY &amp; EMOTIONAL HEALING<br>13 DEC, SUN · 9–11 AM</div>
+      <a class="event" style="--y:2726.5; --h:154; --pt:19" href="https://in.bookmyshow.com/events/write-your-own-story/et44iw5iwp" target="_blank" rel="noopener">WRITE YOUR OWN STORY<br>13 DEC, SUN · 11 AM–1 PM</a>
+      <div class="event no-link" style="--y:2962.5; --h:154; --pt:19">CLAY CHARMS FOR KEYCHAINS<br>13 DEC, SUN · 2–4 PM</div>
+      <a class="event" style="--y:3198.5; --h:154; --pt:19" href="https://www.instagram.com/p/DgRyB40km3S/" target="_blank" rel="noopener">BOOK READING: IT’S ALL IN YOUR MIND<br>13 DEC, SUN · 3–4:30 PM</a>
+      <div class="event no-link" style="--y:3434.5; --h:154; --pt:19">GIRLS’ DAY IN WITH TOTEMI WORLD<br>13 DEC, SUN · 5–7 PM</div>
+      <a class="event" style="--y:3670.5; --h:154; --pt:19" href="https://forms.gle/a7uBCVnq4r91vYoWA" target="_blank" rel="noopener">CHRISTMAS PARTY<br>13 DEC, SUN · 6–9 PM</a>
+      <div class="event no-link" style="--y:3906.5; --h:154; --pt:19">A VERY COSY CHRISTMAS MOVIE NIGHT<br>18 DEC, FRI · 7 PM ONWARDS</div>
+      <div class="event no-link" style="--y:4142.5; --h:154; --pt:19">HANDBUILDING POTTERY<br>19 DEC, SAT · 1–3 PM</div>
+      <div class="event no-link" style="--y:4378.5; --h:154; --pt:19">BATTLE OF THE BOLLYWOOD BADDIES<br>19 DEC, SAT · 5–7 PM</div>
+      <div class="event no-link" style="--y:4614.5; --h:154; --pt:19">BREATHWORK &amp; YOGA<br>20 DEC, SUN · 11 AM–12 PM</div>
+      <div class="event no-link" style="--y:4850.5; --h:154; --pt:19">A SUNDAY SPECIAL CHRISTMAS LUNCH<br>20 DEC, SUN · 1:30 PM ONWARDS</div>
+      <div class="event no-link" style="--y:5086.5; --h:190; --pt:9">THE POD LAMP:<br>MODULAR ORIGAMI WORKSHOP<br>20 DEC, SUN · 4–7 PM</div>
+      <div class="event no-link" style="--y:5358.5; --h:154; --pt:19">CHRISTMAS MIXER BY UNMATCHED<br>24 DEC, THU · 8:30–10 PM</div>
     </nav>
 
     <!-- Footer -->
